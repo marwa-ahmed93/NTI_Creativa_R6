@@ -1,0 +1,116 @@
+
+
+
+/* p{
+    color: teal;
+} */
+
+/* 
+.item{
+text-align: center;
+color: red;
+}
+.item-color{
+    background-color: tan;
+} */
+
+/*
+
+default values 
+1- width  100%
+2-height auto 
+3-   background-color: transparent;
+4-color black
+
+*/
+
+/* h2{
+    background-color: blue;
+    display: inline;
+    width: 30%;
+}
+a{
+    display: block;
+    background-color: rgb(153, 126, 51);
+       width: 30%;
+} */
+
+.parent{
+    /* background-color: tan; */
+}
+
+.parent h1{
+    text-align: center;
+}
+.parent span{
+    color: blue;
+}
+.item{
+    /* background-color: tomato; */
+    width: 32.33%;
+    text-align: center;
+    display: inline-block;
+   
+}
+.item img{
+    width: 100%;
+    /* border-radius: 50%; */
+}
+
+/***************************************************/
+
+/*border
+1-style
+2-color
+3-width
+*/
+
+.border{
+    width: 300px;
+    height: 300px;
+    background-color: tomato;
+    /* border-style: solid;
+    border-color: green;
+    border-width: 10px; */
+    /* border:  10px solid red; */
+
+    /* border-top: 10px dotted rgb(109, 128, 0);
+    border-bottom: 10px solid teal;
+    border-left: 10px solid teal;
+    border-right: 10px solid teal; */
+
+    /* border-radius: 50%; */
+    border-top-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+}
+
+
+/****************** fonts *********************************************/
+/*
+font-size  16px  => 100%  vector
+font-weight  100 --- 900   default => 400
+ font-style: normal;
+*/
+
+@font-face {
+    font-family: Black_Ops_One;
+    src: url(BlackOpsOne-Regular.ttf);
+}
+
+
+p{
+    font-size: 16px ;
+  font-weight: 400 ;
+  font-style: normal;
+font-family: "Lora", serif;
+
+  /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+}
+h1{
+    text-align: center;
+     font-family: "Roboto", sans-serif;
+}
+
+h2{
+    font-family: Black_Ops_One;
+}

@@ -1,0 +1,340 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+<!--  css   internal -->
+<!-- 
+<style>
+    body{
+        background-color: bisque;
+    }
+p{
+    color: teal;
+}
+
+</style> -->
+
+
+<!--  css   external -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a target="_blank" href="about.html">about</a>
+
+
+<!--  heading  -->
+  <!-- style -->
+<h1 style="text-align: center; color: #f8a;">Web Design and Development</h1>
+<hr>
+
+<h2>Web Design</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit.  <br> Quibusdam, excepturi?</p>
+
+<h2>Web Development</h2>
+<p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, excepturi?</p>
+
+
+<!---    
+tags type 
+1- nested tag
+2- empty tag   <hr>   <br> 
+-->
+
+<!-- attribute  -->
+
+<!-- anchors  -->
+<a target="_blank" href="https://ar.wikipedia.org/wiki/%D8%A3%D8%AD%D9%85%D8%AF_%D8%B2%D9%88%D9%8A%D9%84">
+    <img  src="img/images.jpeg"  alt="dr/ahmed zewail" > 
+</a>
+
+<!-- <img src="img/Google_Icons-09-512.webp"  alt="dr/ahmed zewail" > -->
+
+
+
+<hr>
+
+<!-- list  
+1-ul
+2-ol 
+3-dl  
+-->
+
+<ul style="list-style-type: none;">
+ <li>HTML</li>   
+ <li>
+    CSS
+<ul>
+    <li>Padding</li>
+    <li>Margin</li>
+    <li>border</li>
+</ul>
+ </li>   
+ <li>Js</li>
+ <li>PHP</li>   
+
+</ul>
+
+
+
+<hr>
+<ol type="I" start="3">
+     <li>HTML</li>   
+ <li>
+    CSS
+<ul>
+    <li>Padding</li>
+    <li>Margin</li>
+    <li>border</li>
+</ul>
+ </li>   
+ <li>Js</li>
+ <li>PHP</li>   
+</ol>
+
+
+<hr>
+
+<dl>
+    <dt>HTML</dt>
+    <dd>Lorem ipsum dolor sit amet.</dd>
+</dl>
+    
+
+
+<hr>
+
+<!---   
+table 
+-->
+
+
+<table border="10">
+
+
+
+
+    <thead style="background-color: blue;">
+        <th colspan="2">Name</th>
+        <!-- <th>Gender</th> -->
+        <th>Age</th>
+        <th>Title</th>
+    </thead>
+
+<tbody style="background-color: aquamarine;">
+    
+     <tr>
+        <td>Ahmed</td>
+        <td>mail</td>
+        <td>25</td>
+        <td rowspan="2">doctor</td>
+    </tr>
+
+     <tr>
+        <td>mona</td>
+        <td>female</td>
+        <td>20</td>
+       
+    </tr>
+</tbody>
+
+
+</table>
+
+
+
+
+<!---color 
+R    G     B   16  0123456789abcdef
+ff   ff     ff  white   f  f   f 
+00   00      00  black  0  0   0
+ff   00    00       red   f00
+-->
+
+
+
+<hr>
+
+<!---   forms 
+int x = 5 ;
+1- value  => 5
+2- type => int
+3- name  => x
+-->
+
+<form>
+    <label for="">Username:</label>
+<input type="text" required name="username" placeholder="enter name"> <span>*</span>
+
+<br>
+<br>
+
+  <label for="">Email:</label>
+<input type="email" name="email" placeholder="enter email">
+
+
+<br>
+<br>
+
+  <label for="">password:</label>
+<input type="password" name="password" placeholder="enter password">
+
+
+<br>
+<br>
+
+  <label for="">age:</label>
+<input type="number" name="age" placeholder="enter age">
+
+<br>
+<br>
+
+  <label for="">phone:</label>
+<input type="tel" name="phone" placeholder="enter phone">
+
+
+<br>
+<br>
+
+  <label for="">date:</label>
+<input type="datetime-local" name="date" placeholder="enter date">
+
+
+<br>
+<br>
+
+  <label for="">date:</label>
+<input type="color" name="date" placeholder="enter date">
+
+
+
+<br>
+<br>
+
+  <label for="">date:</label>
+<input type="file" name="date" placeholder="enter date">
+
+
+<br>
+<br>
+
+<label for="">date:</label>
+<textarea rows="15" cols="50" name="desc" id=""></textarea>
+
+<br>
+<br>
+
+
+
+<br>
+<br>
+<!--  radio -->
+  
+<input type="radio" name="gender" value="male" placeholder="enter date"><label for="">Male</label>
+<input type="radio" name="gender" value="female" placeholder="enter date"><label for="">female</label>
+
+
+<br>
+<br>
+
+
+<input type="checkbox" name="tec" value="HTML" placeholder="enter date"><label for="">HTML</label>
+<input type="checkbox" name="tec" value="CSS" placeholder="enter date"><label for="">CSS</label>
+<input type="checkbox" name="tec" value="JS" placeholder="enter date"><label for="">JS</label>
+<input type="checkbox" name="tec" value="PHP" placeholder="enter date"><label for="">PHP</label>
+
+
+
+<br>
+<br>
+
+<select name="country" id="">
+    <option value="cairo">Egypt</option>
+    <option value="china">china</option>
+    <option value="landon">landon</option>
+</select>
+
+
+<br>
+<br>
+
+
+
+
+<button type="submit">login</button>
+</form>
+
+
+
+<hr>
+<hr>
+
+Lorem <del>10$ </del> 5$  dolor sit <mark>amet</mark>. 
+
+10 <sup>2</sup>
+
+H <sub>2</sub> O
+
+
+
+
+<hr>
+<hr>
+
+
+<!--   media
+  1-audio
+  2- video
+  3-iframe
+--> 
+
+
+<audio controls muted autoplay loop>
+    <source src="img/001.mp3">
+</audio>
+
+
+<video width="400" controls autoplay muted loop>
+    <source src="img/WhatsApp Video 2024-05-04 at 6.33.40 PM.mp4">
+</video>
+
+
+
+<!-- <iframe src="" frameborder="0"></iframe> -->
+
+
+
+<!-- <iframe width="560" height="315" src="https://www.youtube.com/embed/SZiVdV4e0lk?si=uy-uvn3xrj0izE3D" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+ -->
+<!-- 
+
+
+ <iframe 
+ src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3434.735521918022!2d31.489882325618744!3d30.58501069275885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7f053e8ae6503%3A0x2b59066223de56cf!2z2YPZhNmK2Kkg2KfZhNi52YTZiNmFINis2KfZhdi52Kkg2KfZhNiy2YLYp9iy2YrZgg!5e0!3m2!1sar!2seg!4v1796548518071!5m2!1sar!2seg"
+  width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+ -->
+
+
+
+  <!-- <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3434.735521918022!2d31.489882325618744!3d30.58501069275885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f7f053f655173d%3A0x72c5339308073d86!2z2YPZhNmK2Kkg2KfZhNi12YrYr9mE2Kkg2KzYp9mF2LnYqSDYp9mE2LLZgtin2LLZitmC!5e0!3m2!1sar!2seg!4v1796548589033!5m2!1sar!2seg" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe> -->
+
+
+
+  <!----              
+  css
+   1-external
+   2-internal
+   3-inline
+  -->
+
+
+
+
+</body>
+</html>
