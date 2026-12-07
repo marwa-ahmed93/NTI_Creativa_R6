@@ -1,3 +1,31 @@
+HTML 
+tags => <html>
+head && body 
+h1-h6  => pascal van
+tags type 
+img tag => src alt
+ <a> => anchor tag  taget _blank
+list => ol ul dl
+table
+style ttribute
+color =>RGB hexa decimal =>16
+comments
+lorem
+formating alt shift f
+forms
+index page
+forms
+ <b> <u> <sup> <sub> <mark> <del> <i>
+media => video audio ifram
+
+
+css               
+classes
+div =>csswinner.com
+defaults value 
+ -color-background-width-height 
+display =>   inline&block  
+
 ------------------------------------session_2----------------------------------------
  
 border
