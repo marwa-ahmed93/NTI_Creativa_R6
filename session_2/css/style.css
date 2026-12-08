@@ -1,0 +1,217 @@
+
+*{
+  box-sizing: border-box;  
+
+}
+
+
+/**********  spacing ****************************************/
+/*margin*/
+.marg{
+    background-color: blueviolet;
+    width: 300px;
+    height: 300px;
+
+    /* margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-bottom: 100px; */
+    /*  top   right  bottom left  **/
+    /* margin: 100px 100px 200px 50px; */
+
+    margin: 100px auto; /* center the element horizontally */
+
+
+
+    /* padding-top: 100px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-bottom: 100px; */
+
+  padding: 10px 20px; /* top/bottom right/left */
+
+  text-align: center;
+
+}
+
+
+
+
+
+/******************** background img *************************************************/
+/*
+ background-size: 100% 100%;   // cover the entire element
+ background-size: cover;       // cover the entire element, but maintain aspect ratio
+*/
+.back-img{
+  /* background-color: blueviolet; */
+  color: white;
+  font-size: 20px;
+  border: 5px solid red
+  ;
+  width: 650px;
+  height: 800px;
+
+  background-image: url(../images/bgs.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+
+/* background-image: url(../images/taxi.png) , url(../images/images.jpg);
+
+background-repeat: repeat-x , repeat-y;
+background-position: center center; */
+
+}
+
+
+
+/******************  floating *****************************************************/
+
+.our-item{
+  /* background-color: brown; */
+  width: 90%;
+  margin: 50px auto;
+}
+.item{
+  /* background-color: red; */
+  width: 25%;
+  text-align: center;
+  /* display: inline-block */
+float: left;
+padding: 15px 20px;
+/* border: 1px solid black; */
+
+
+/* margin: 10px; */
+
+
+}
+
+.inner-item{
+  background-color: rgb(226, 226, 233);
+  border-radius: 20px;
+  padding: 10px;
+}
+
+.item img{
+  border-radius: 50%;
+}
+.item h2{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: rgb(77, 75, 75);
+}
+.item p{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: gray;
+  font-size: 19px;
+}
+.item .line{
+  width: 30%;
+  height: 5px;
+  background-color: gray;
+  margin: auto;
+
+}
+
+.clr{
+  clear: both;
+}
+
+
+
+.test{
+  width: 200px;
+  height: 200px;
+  background-color: brown;
+
+  margin: 20px;
+  padding: 10px;
+}
+.test p{
+  background-color: yellow;
+  padding: 10px;
+}
+
+
+
+
+
+/******************************* -media query  **********************************/
+
+
+/*
+
+ 600> xs
+  600 >sm> 768
+  768> md >992
+  992> lg >1200
+       xl>1200
+*/
+
+
+
+@media screen and (min-width: 1200px) {
+  .item{
+  width: 25%;
+}
+.item img{
+  width: 80%;
+}
+}
+
+@media screen and (max-width: 1199px) and (min-width: 992px) {
+  .item{
+  width: 25%;
+}
+.item img{
+  width: 80%;
+}
+}
+
+@media screen and (max-width: 991px) and (min-width: 768px) {
+  .item{
+  width: 50%;
+}
+.item img{
+  width: 80%;
+}
+}
+
+
+@media screen and (max-width: 767px) and (min-width: 600px) {
+  .item{
+  width: 100%;
+}
+.item img{
+  width: 80%;
+}
+
+}
+
+@media screen and (max-width: 599px) {
+  .item{
+  width: 100%;
+}
+
+.item img{
+  width: 80%;
+}
+
+}
+
+
+/* @media screen and  (max-width: 768px) {
+.item{
+  width: 50%;
+}
+.item img{
+  width: 80%;
+}
+} */
+
+
+
+
+
+

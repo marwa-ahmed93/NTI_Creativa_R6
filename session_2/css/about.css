@@ -1,0 +1,250 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+
+/******* position *********************/
+/*
+position: relative;
+position: absolute;
+position: static;  => default value
+position: fixed;
+position: sticky;
+
+
+*/
+
+.container{
+    width: 500px;
+    height: 500px;
+    background-color: rgb(19, 201, 65);
+    position: relative;
+}
+.parent{
+width: 300px;
+height: 300px;
+background-color: yellow;
+position: relative;
+}
+
+.pos{
+    width: 30%;
+    height: 150px;
+    background-color: red;
+    /* position: absolute; */
+    /* bottom: 0;
+    right: 0; */
+    /* top:0; */
+    /* right: 0; */
+    position: relative;
+    top: 50px;
+    left: 50px;
+
+}
+.pos:hover{
+   top: 0;
+   left: 0;
+}
+
+
+.fix{
+    width: 50px ;
+    height: 50px;
+    background-color: brown;
+    border-radius: 50% ;
+    position: fixed;
+    right: 5px;
+}
+
+ul{
+    background-color: teal;
+    list-style-type: none;
+    /* position: fixed;
+    top: 0;
+    width: 100%; */
+    overflow: hidden;
+
+}
+.clr{
+    clear: both;
+}
+li{
+    float: left;
+    padding: 15px;
+    font-size: 20px;
+
+}
+
+h2{
+    text-align: center;
+    background-color: rosybrown;
+    padding: 10px;
+    position: sticky;
+    top: 0;
+}
+
+
+
+/********************** overflow *******************************************/
+/*
+overflow: hidden;
+   overflow: scroll;
+       overflow: auto;
+*/
+.over{
+    width: 300px;
+    height: 300px;
+    border: 2px solid black;
+    overflow: auto;
+}
+
+
+
+/*********************** collapse margin *******************************************/
+
+.parent-col{
+    width: 300px;
+    height: 300px;
+    background-color: yellow;
+    /* padding: .2px;
+    border: 0.1 px solid black; */
+    overflow: hidden;
+   
+}
+.chiled{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+   margin-top: 50px;
+}
+
+
+
+
+
+/*********************** z-index *******************************************/
+.one{   
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    position: absolute;
+    top: 100px;
+    left: 100px;
+    z-index: 10;
+}
+.two{
+    width: 100px;
+    height: 100px;
+    background-color: yellow;
+    position: absolute;
+    top: 120px;
+    left: 120px;
+   z-index: 11;
+}
+.three{
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    position: absolute;
+    top: 140px;
+    left: 140px;
+     z-index: 20;
+}
+
+
+
+/**********************    hidden element     *********************/
+/*
+1-   visibility: hidden; 
+2-display: none;
+3-opacity : 0--1
+4-rgba(255 , 0 , 0, 0.5)  => red with opacity 0.5
+*/
+
+.hidd{
+    width: 100px;
+    height: 100px;
+    background-color: rgba(255 , 0 , 0, 0.5);
+
+     /* visibility: hidden; */
+     /* display: block; */
+     /* opacity: 0 ; */
+}
+
+
+/**
+color
+hexadecimal  16
+rgb  
+( 0-255  , 0-255  , 0-255  )
+**/
+
+
+
+
+
+/**************************************************************************/
+.header{
+    background-image: url(../images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    position: relative;
+    /* overflow: hidden; */
+}
+.liner{
+    background-color: rgba(0 , 0 , 0 , 0.6) ;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+#caption{
+    /* background-color: tomato; */
+    width: 40%;
+    margin: 200px auto;
+    text-align: center;
+    color: white;
+
+}
+
+.caption h1{
+    font-size: 40px;
+    font-weight: 700;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ul li a{
+    text-decoration: none;
+    color: aliceblue;
+    font-size: 22px;
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+
+#about{
+    height: 400px;
+    background-color: tomato;
+}
+
+
+#contact{
+    height: 400px;
+    background-color: rgb(14, 190, 14);
+}
+
+#gallary{
+    height: 400px;
+    background-color: rgb(103, 51, 170);
+}
+
+html{
+    scroll-behavior: smooth;
+}
