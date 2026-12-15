@@ -1,0 +1,309 @@
+/*
+* Prefixed by https://autoprefixer.github.io
+* PostCSS: v8.5.15,
+* Autoprefixer: v10.5.0
+* Browsers: last 4 version
+*/
+
+*{
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root{
+    --main-color: rgb(196, 134, 55) ;
+    --badel:red ;
+    --second-color: rgb(100, 113, 50) ;
+    --main-font-size: 18px ;
+    --main-padding :8px ;
+
+}
+
+html{
+    --main-color: rgb(55, 196, 149) ;
+    --badel:red ;
+    --second-color: rgb(100, 113, 50) ;
+    --main-font-size: 18px ;
+    --main-padding :8px ;
+
+}
+
+
+
+.parent{
+    width: 300px;
+    height: 300px;
+    background-color: var(--main-color , var(--badel , green));
+    font-size: var(--main-font-size);
+    padding: var(--main-padding);
+}
+.item{
+width: 120px;
+height: 120px;
+background-color: var(--second-color);
+}
+
+
+
+
+
+
+nav{
+    background-color: gray;
+}
+nav ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    list-style-type: none;
+    padding: var(--main-padding);
+    
+}
+nav ul li{
+     padding: var(--main-padding);
+}
+li a{
+    text-decoration: none;
+    color: brown;
+    font-size: var(--main-font-size);
+}
+ li a{
+ color: chartreuse;
+    font-size: 22px;
+}
+
+
+
+
+
+
+
+
+
+
+/******************** animation  **********************************/
+
+.anima{
+    width: 300px;
+    height: 300px;
+    background-color: blue;
+    -webkit-animation-name: coloring ;
+            animation-name: coloring ; 
+    -webkit-animation-duration: 3s; 
+            animation-duration: 3s;
+    -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+    -webkit-animation-direction: alternate;
+            animation-direction: alternate;
+}
+
+
+
+@-webkit-keyframes coloring {
+    0%{background-color: blue;}
+    50%{background-color: orange; }
+    100%{background-color: red;}
+}
+
+
+
+@keyframes coloring {
+    0%{background-color: blue;}
+    50%{background-color: orange; }
+    100%{background-color: red;}
+}
+
+
+/* .header{
+    height: 100vh;
+    background-image: url(../images/portfolio-1.jpg);
+    background-size: cover;
+    background-position: center center;
+    animation-name: slider;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+} */
+
+
+/* @keyframes slider {
+    0%{    background-image: url(../images/portfolio-1.jpg); height: 0; width: 0;}
+    25%{     background-image: url(../images/portfolio-3.jpg); height: 100vh; width: 100%; }
+    50%{     background-image: url(../images/portfolio-4.jpg);  height: 0; width: 0;}
+    75%{     background-image: url(../images/bgs.jpg); height: 100vh; width: 100%; }
+    100%{     background-image: url(../images/shutterstock_277750193.jpg);  height: 0; width: 0; }
+
+    
+} */
+
+
+
+.img{
+
+    -webkit-animation-name: move;
+
+            animation-name: move;
+    -webkit-animation-duration: 3s;
+            animation-duration: 3s;
+    position: relative;
+    /* animation-fill-mode: forwards; */
+}
+@-webkit-keyframes move {
+    0%{top: 0; left: 0;    -webkit-transform: rotateY(180deg) ;    transform: rotateY(180deg) ; }
+    50%{top: 0; left: 800px;    -webkit-transform: rotateY(180deg) ;    transform: rotateY(180deg) ; }
+    51%{top: 0; left: 800px;  -webkit-transform: rotateY(0);  transform: rotateY(0);}
+    100%{top: 0; left: 0; -webkit-transform: rotateY(0); transform: rotateY(0);}
+}
+@keyframes move {
+    0%{top: 0; left: 0;    -webkit-transform: rotateY(180deg) ;    transform: rotateY(180deg) ; }
+    50%{top: 0; left: 800px;    -webkit-transform: rotateY(180deg) ;    transform: rotateY(180deg) ; }
+    51%{top: 0; left: 800px;  -webkit-transform: rotateY(0);  transform: rotateY(0);}
+    100%{top: 0; left: 0; -webkit-transform: rotateY(0); transform: rotateY(0);}
+}
+
+
+
+.type{
+    text-align: center;
+}
+
+.type::after{
+    content: " |";
+    -webkit-animation-name: typed;
+            animation-name: typed;
+    -webkit-animation-duration: 2s;
+            animation-duration: 2s;
+    -webkit-animation-iteration-count: infinite;
+            animation-iteration-count: infinite;
+    -webkit-animation-fill-mode: both;
+            animation-fill-mode: both;
+}
+@-webkit-keyframes typed {
+   0%{ content: " |";} 
+   2%{ content: " |D";}
+   4%{ content: " |De";}
+   6%{ content: " |Des";}
+   8%{ content: " |Desi";}
+   10%{ content: " |Desig";}
+   12%{ content: " |Design";}
+   14%{ content: " |Desig";}
+   16%{ content: " |Desi";}
+   18%{ content: " |Des";}
+   20%{ content: " |De";}
+   22%{ content: " |D";}
+   24%{ content: " |";}
+   28%{ content: " |D";}
+   30%{ content: " |De";}
+   32%{ content: " |Dev";}
+   34%{ content: " |Devl";}
+   36%{ content: " |Devli";}
+   38%{ content: " |Devllio";}
+   40%{ content: "Devlliop";}
+   42%{ content: "Devlliopm";}
+   44%{ content: "Devlliope";}
+   46%{ content: "Devlliopen";}
+   48%{ content: "Devlliopent";}
+}
+@keyframes typed {
+   0%{ content: " |";} 
+   2%{ content: " |D";}
+   4%{ content: " |De";}
+   6%{ content: " |Des";}
+   8%{ content: " |Desi";}
+   10%{ content: " |Desig";}
+   12%{ content: " |Design";}
+   14%{ content: " |Desig";}
+   16%{ content: " |Desi";}
+   18%{ content: " |Des";}
+   20%{ content: " |De";}
+   22%{ content: " |D";}
+   24%{ content: " |";}
+   28%{ content: " |D";}
+   30%{ content: " |De";}
+   32%{ content: " |Dev";}
+   34%{ content: " |Devl";}
+   36%{ content: " |Devli";}
+   38%{ content: " |Devllio";}
+   40%{ content: "Devlliop";}
+   42%{ content: "Devlliopm";}
+   44%{ content: "Devlliope";}
+   46%{ content: "Devlliopen";}
+   48%{ content: "Devlliopent";}
+}
+
+
+
+
+
+
+
+
+
+/**************  css nesting  *************************************/
+
+.parent-nest{
+    background-color: tomato;
+    width: 300px;
+    height: 300px;
+
+    &:hover{
+        background-color: rgb(185, 39, 13);
+    }
+
+.child{
+    background-color: teal;
+    width: 150px;
+    height: 150px;
+    text-align: center;
+    margin: auto;
+    h3{
+        color: #ff5;
+    }
+    p{
+        color: tan;
+    }
+}
+
+
+}
+
+
+
+
+/******** box-shadow ****************************************************/
+
+.box{
+    /* width: 200px;
+    height: 200px;
+    background-color: blue;
+    margin: 20px auto;
+    box-shadow: 22px 21px 42px 2px rgba(0,0,0,0.75); */
+
+
+    text-align: center;
+   text-shadow: 2px 45px 3px rgba(0,0,0,0.6);
+}
+
+
+
+
+
+
+
+
+
+
+/**************************************************************************/
+
+.linera{
+    height: 100vh;
+    /* background-image: linear-gradient(to right ,rgba(153, 46, 46 , 0.4)  , rgba(172, 210, 140 , 0.4) , rgba(184, 75, 56 , 0.4) , rgba(216, 216, 67 , 0.4)) , url(../images/business-2.jpg); */
+      /* background-image: linear-gradient(to right , rgba(0, 0, 0 , 0.4) ) , url(../images/business-2.jpg); */
+        background-image: radial-gradient(teal ,  blue , orange);
+  
+    background-size: cover;
+    background-position: center center;
+
+}
